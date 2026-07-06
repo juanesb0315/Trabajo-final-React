@@ -1,0 +1,189 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin Principal",
+      "email": "admin@tienda.com",
+      "password": "admin123",
+      "role": "admin",
+      "phone": "3001234567",
+      "address": "Calle Principal 123"
+    },
+    {
+      "id": 2,
+      "name": "Esteban Betancur",
+      "email": "estebanbetancur5@gmail.com",
+      "password": "123456",
+      "role": "client",
+      "phone": "3332536230",
+      "address": "Calle 45 57A 22"
+    },
+    {
+      "id": 3,
+      "name": "esteban",
+      "email": "esteban@gil.com",
+      "password": "123456",
+      "role": "client",
+      "phone": "3005248655",
+      "address": "120g 55-28"
+    },
+    {
+      "id": 4,
+      "name": "Juan Betancourt",
+      "email": "juan@gmail.com",
+      "password": "123456",
+      "role": "client",
+      "phone": "3216764622",
+      "address": "calle 70 #27-15"
+    },
+    {
+      "id": 5,
+      "name": "juan sebastian",
+      "email": "sebas@gmail.com",
+      "password": "123456",
+      "role": "admin",
+      "phone": "",
+      "address": ""
+    }
+  ],
+  "products": [
+    {
+      "id": 2,
+      "name": "MacBook Air M3",
+      "description": "Laptop ultraligera con chip M3, batería de largo alcance y diseño elegante para trabajar y crear.",
+      "description_corta": "Laptop ligera, rendimiento potente",
+      "price": 6499000,
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500&h=500&fit=crop&auto=format",
+      "stock": 12,
+      "category": "Laptops"
+    },
+    {
+      "id": 3,
+      "name": "AirPods Pro 2",
+      "description": "Auriculares inalámbricos con cancelación activa de ruido y sonido espacial para una escucha inmersiva.",
+      "description_corta": "Audio inmersivo, cancelación de ruido",
+      "price": 1299000,
+      "image": "https://images.unsplash.com/photo-1606225457115-9b0de873c5e4?w=500&h=500&fit=crop&auto=format",
+      "stock": 30,
+      "category": "Audio"
+    },
+    {
+      "id": 4,
+      "name": "Galaxy Watch 7",
+      "description": "Smartwatch con seguimiento avanzado de salud, monitoreo del sueño y diseño fino y cómodo.",
+      "description_corta": "Reloj inteligente, salud y fitness",
+      "price": 1199000,
+      "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500&h=500&fit=crop&auto=format",
+      "stock": 22,
+      "category": "Wearables"
+    },
+    {
+      "id": 5,
+      "name": "Nintendo Switch OLED",
+      "description": "Consola portátil con pantalla OLED vibrante, perfecta para jugar en casa o en movimiento.",
+      "description_corta": "Consola portátil, pantalla OLED",
+      "price": 2399000,
+      "image": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=500&h=500&fit=crop&auto=format",
+      "stock": 16,
+      "category": "Gaming"
+    },
+    {
+      "id": 6,
+      "name": "Logitech MX Master 3S",
+      "description": "Mouse ergonómico premium con precisión ultrarrápida y múltiples funciones para productividad.",
+      "description_corta": "Mouse premium, productividad sin límites",
+      "price": 799000,
+      "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=500&h=500&fit=crop&auto=format",
+      "stock": 25,
+      "category": "Accesorios"
+    },
+    {
+      "id": 7,
+      "name": "Canon EOS R10",
+      "description": "Cámara mirrorless compacta con enfoque automático rápido y calidad profesional para crear contenido.",
+      "description_corta": "Cámara mirrorless, contenido profesional",
+      "price": 3899000,
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500&h=500&fit=crop&auto=format",
+      "stock": 10,
+      "category": "Cámaras"
+    },
+    {
+      "id": 8,
+      "name": "Xiaomi 14 Ultra",
+      "description": "Teléfono con cámara Leica, rendimiento de alto nivel y batería de larga duración para cada jornada.",
+      "description_corta": "Cámara Leica, rendimiento superior",
+      "price": 4599000,
+      "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500&h=500&fit=crop&auto=format",
+      "stock": 14,
+      "category": "Ofertas"
+    }
+  ],
+  "orders": [
+    {
+      "id": 4,
+      "userId": 2,
+      "userName": "Esteban Betancur",
+      "items": [
+        {
+          "productId": 3,
+          "name": "Camiseta Deportiva",
+          "quantity": 1,
+          "price": 85000
+        }
+      ],
+      "total": 85000,
+      "status": "Pendiente",
+      "date": "2026-07-03T01:57:28.315Z"
+    },
+    {
+      "id": 5,
+      "userId": 2,
+      "userName": "Esteban Betancur",
+      "items": [
+        {
+          "productId": 1,
+          "name": "iPhone 15 Pro",
+          "quantity": 1,
+          "price": 4999000
+        },
+        {
+          "productId": 2,
+          "name": "MacBook Air M3",
+          "quantity": 1,
+          "price": 6499000
+        },
+        {
+          "productId": 3,
+          "name": "AirPods Pro 2",
+          "quantity": 1,
+          "price": 1299000
+        }
+      ],
+      "total": 12797000,
+      "status": "Rechazado",
+      "date": "2026-07-06T19:58:50.474Z"
+    },
+    {
+      "id": 6,
+      "userId": 4,
+      "userName": "Juan Betancourt",
+      "items": [
+        {
+          "productId": 4,
+          "name": "Galaxy Watch 7",
+          "quantity": 1,
+          "price": 1199000
+        },
+        {
+          "productId": 2,
+          "name": "MacBook Air M3",
+          "quantity": 1,
+          "price": 6499000
+        }
+      ],
+      "total": 7698000,
+      "status": "Aprobado",
+      "date": "2026-07-06T20:22:04.458Z"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+    "name": "tienda-online-backend",
+    "version": "1.0.0",
+    "description": "Backend para tienda online con JSON Server",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node server.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "cors": "^2.8.5",
+        "json-server": "^0.17.4"
+    }
+}
